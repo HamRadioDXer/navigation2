@@ -1,0 +1,14 @@
+<library path="loader_global_planner">
+  <class type="loader_global_planner::LoaderGlobalPlanner" base_class_type="nav2_core::GlobalPlanner">
+    <description>
+      Advanced global path planner specifically designed for autonomous loaders.
+      Features include:
+      - Hybrid A* algorithm optimized for loader kinematics
+      - Multi-target task sequencing and optimization
+      - Dynamic obstacle avoidance and safety monitoring
+      - Terrain-aware path planning with stability analysis
+      - Work zone-specific cost functions and constraints
+      - Real-time path adaptation for construction environments
+    </description>
+  </class>
+</library>
