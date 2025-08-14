@@ -1,0 +1,26 @@
+# GPS Trajectory Recorder Parameters
+# 适用于阿克曼底盘的GPS轨迹录制配置
+
+gps_trajectory_recorder:
+  ros__parameters:
+    # 轨迹基本信息
+    trajectory_name: "ackermann_test_trajectory"
+    output_directory: "trajectories"
+    
+    # 录制参数
+    recording_frequency: 10.0        # Hz - GPS数据录制频率
+    auto_start_recording: false      # 是否自动开始录制
+    
+    # 车辆参数 (阿克曼底盘)
+    wheel_base: 2.7                  # 米 - 轴距
+    max_steering_angle: 0.6          # 弧度 - 最大转向角 (~34度)
+    max_velocity: 15.0               # m/s - 最大速度
+    
+    # GPS质量要求
+    min_gps_quality: 1               # 最小GPS质量 (0=无效, 1=GPS, 2=DGPS)
+    
+    # 话题重映射 (如果需要)
+    # gps_topic: "/gps/fix"
+    # velocity_topic: "/cmd_vel"
+    # odom_topic: "/odom"
+    # steering_topic: "/steering_angle"

@@ -1,0 +1,150 @@
+# GPS Trajectory Data for Ackermann Chassis
+trajectory_info:
+  name: "example_ackermann_trajectory"
+  description: "GPS trajectory recorded for Ackermann chassis"
+  total_points: 10
+  total_distance: 50.0
+  total_duration: 25.0
+  wheel_base: 2.7
+  max_steering_angle: 0.6
+  max_velocity: 15.0
+  average_velocity: 2.0
+  max_recorded_velocity: 3.0
+
+bounds:
+  min_latitude: 39.123456
+  max_latitude: 39.124456
+  min_longitude: -77.654321
+  max_longitude: -77.653321
+
+trajectory_points:
+  - sequence_id: 0
+    timestamp: 1701234567.123456789
+    latitude: 39.123456
+    longitude: -77.654321
+    altitude: 100.5
+    gps_quality: 2
+    hdop: 1.2
+    velocity:
+      linear_x: 2.0
+      linear_y: 0.0
+      angular_z: 0.0
+    steering_angle: 0.0
+    odometry_distance: 0.0
+  - sequence_id: 1
+    timestamp: 1701234569.623456789
+    latitude: 39.123556
+    longitude: -77.654221
+    altitude: 100.6
+    gps_quality: 2
+    hdop: 1.1
+    velocity:
+      linear_x: 2.5
+      linear_y: 0.0
+      angular_z: 0.1
+    steering_angle: 0.05
+    odometry_distance: 5.0
+  - sequence_id: 2
+    timestamp: 1701234572.123456789
+    latitude: 39.123656
+    longitude: -77.654121
+    altitude: 100.7
+    gps_quality: 2
+    hdop: 1.0
+    velocity:
+      linear_x: 3.0
+      linear_y: 0.0
+      angular_z: 0.15
+    steering_angle: 0.1
+    odometry_distance: 10.0
+  - sequence_id: 3
+    timestamp: 1701234574.623456789
+    latitude: 39.123756
+    longitude: -77.654021
+    altitude: 100.8
+    gps_quality: 2
+    hdop: 1.1
+    velocity:
+      linear_x: 2.8
+      linear_y: 0.0
+      angular_z: 0.1
+    steering_angle: 0.08
+    odometry_distance: 15.0
+  - sequence_id: 4
+    timestamp: 1701234577.123456789
+    latitude: 39.123856
+    longitude: -77.653921
+    altitude: 100.9
+    gps_quality: 2
+    hdop: 1.2
+    velocity:
+      linear_x: 2.5
+      linear_y: 0.0
+      angular_z: 0.05
+    steering_angle: 0.03
+    odometry_distance: 20.0
+  - sequence_id: 5
+    timestamp: 1701234579.623456789
+    latitude: 39.123956
+    longitude: -77.653821
+    altitude: 101.0
+    gps_quality: 2
+    hdop: 1.0
+    velocity:
+      linear_x: 2.0
+      linear_y: 0.0
+      angular_z: 0.0
+    steering_angle: 0.0
+    odometry_distance: 25.0
+  - sequence_id: 6
+    timestamp: 1701234582.123456789
+    latitude: 39.124056
+    longitude: -77.653721
+    altitude: 101.1
+    gps_quality: 2
+    hdop: 1.1
+    velocity:
+      linear_x: 2.2
+      linear_y: 0.0
+      angular_z: -0.05
+    steering_angle: -0.03
+    odometry_distance: 30.0
+  - sequence_id: 7
+    timestamp: 1701234584.623456789
+    latitude: 39.124156
+    longitude: -77.653621
+    altitude: 101.2
+    gps_quality: 2
+    hdop: 1.2
+    velocity:
+      linear_x: 2.5
+      linear_y: 0.0
+      angular_z: -0.1
+    steering_angle: -0.08
+    odometry_distance: 35.0
+  - sequence_id: 8
+    timestamp: 1701234587.123456789
+    latitude: 39.124256
+    longitude: -77.653521
+    altitude: 101.3
+    gps_quality: 2
+    hdop: 1.0
+    velocity:
+      linear_x: 2.8
+      linear_y: 0.0
+      angular_z: -0.15
+    steering_angle: -0.1
+    odometry_distance: 40.0
+  - sequence_id: 9
+    timestamp: 1701234589.623456789
+    latitude: 39.124356
+    longitude: -77.653421
+    altitude: 101.4
+    gps_quality: 2
+    hdop: 1.1
+    velocity:
+      linear_x: 2.0
+      linear_y: 0.0
+      angular_z: 0.0
+    steering_angle: 0.0
+    odometry_distance: 45.0
