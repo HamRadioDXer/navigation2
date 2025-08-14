@@ -1,0 +1,26 @@
+# GPS Trajectory Reader Parameters
+# 适用于阿克曼底盘的GPS轨迹跟踪配置
+
+gps_trajectory_reader:
+  ros__parameters:
+    # 轨迹文件设置
+    trajectory_file: ""              # 指定轨迹文件 (空则自动加载最新)
+    trajectory_directory: "trajectories"
+    auto_load_latest: true           # 自动加载最新轨迹文件
+    
+    # 发布参数
+    publish_frequency: 10.0          # Hz - 目标点发布频率
+    
+    # 跟踪参数
+    lookahead_distance: 2.0          # 米 - 前瞻距离
+    goal_tolerance: 0.5              # 米 - 目标点容差
+    
+    # 轨迹播放选项
+    loop_trajectory: false           # 是否循环播放轨迹
+    reverse_trajectory: false        # 是否反向播放轨迹
+    
+    # 话题重映射 (如果需要)
+    # current_pose_topic: "/current_pose"
+    # target_pose_topic: "/target_pose"
+    # target_velocity_topic: "/target_velocity"
+    # trajectory_path_topic: "/trajectory_path"
